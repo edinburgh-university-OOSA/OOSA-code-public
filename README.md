@@ -4,7 +4,7 @@ This is the repository for the University of Edinburgh's [GPPSA](https://www.drp
 
 The repository is broken down by week and foudnation sections, linked to below.
 
-[Foundations](https://github.com/edinburgh-university-OOSA/OOSA-code-public/blob/main/README.md/##Foundations)
+[Foundations](https://github.com/edinburgh-university-OOSA/OOSA-code-public/blob/main/README.md/#week-1)
 [Week 1](Week 1)
 
 
