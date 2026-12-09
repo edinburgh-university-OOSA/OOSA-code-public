@@ -4,12 +4,12 @@ This is the repository for the University of Edinburgh's [GPPSA](https://www.drp
 
 The repository is broken down by week and foudnation sections, linked to below.
 
-[Foundations](Foundations)
+[Foundations](https://github.com/edinburgh-university-OOSA/OOSA-code-public/blob/main/README.md/##Foundations)
 [Week 1](Week 1)
 
 
 
-## Foundations {Foundations}
+## Foundations
 
 The **foundations** folder contains some warm up exercises to transition on to the course. There are two folders within:
 
@@ -21,7 +21,7 @@ The basic\_features folder contains a set of scripts introducing the basic Pytho
 The **iterating** directory contains some exercises to practice using loops and work up to moving around a raster dataset.
 
 
-## Week 1 {Week 1}
+## Week 1
 
 Week 1 covers:
 
